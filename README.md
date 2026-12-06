@@ -1,10 +1,17 @@
 # deckfighter-prototype
 
+> [!IMPORTANT]
+> **Development Update — December 2026**
+>
+> This repository contains the original public Godot prototype of DeckFighter and is retained for historical and portfolio purposes. Active development has since transitioned to a private Unreal Engine 5 project at Decedream Studio LLC.
+>
+> The current iteration significantly expands the original gameplay and combat systems, character animation, enemy AI, visual effects, audio integration, localization, and automated testing infrastructure.
+>
+> The current project is being developed as a commercial game, and its source code and production assets are not publicly available. The documentation below describes the legacy Godot prototype, not the current architecture or scope of DeckFighter.
+
 A tactical fighting-game / deckbuilder hybrid prototype built in Godot.
 
 **Core idea:** combine fighting-game frame logic with tactical decision making, spacing, stance pressure, interrupts, trades, combo routing, and readable cinematic combat timing.
-
-> Current status: experimental prototype / vertical slice.
 
 ---
 
@@ -232,11 +239,11 @@ for the current combat system direction and planned modular structure.
 
 ---
 
-## Development Status
+## Legacy Prototype Status
 
-This is a work-in-progress prototype.
+At the time of the transition to Unreal Engine 5, this Godot version was an experimental prototype / vertical slice.
 
-Art, polish, progression systems, final balance, onboarding, and final presentation are still placeholder / WIP.
+Art, polish, progression systems, final balance, onboarding, and final presentation were still placeholder / WIP. Active development now takes place in the private Unreal Engine 5 project.
 
 ---
 
